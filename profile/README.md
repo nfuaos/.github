@@ -4,15 +4,15 @@
   </a>
 </p>
 
-<h1 align="center">NFUA OS 26.04 Beta 2.0</h1>
+<h1 align="center">NFUA OS 26.04 Beta 3.0</h1>
 
 <p align="center">
-  <strong>Pure-Rust desktop shell &amp; 86 built-in apps on uncomposited X11 — up to 10× faster launches, 0.69 GB idle RAM (0.8 GB with 16 apps open), built-in live wallpapers, and Day 1 Fortnite Linux Beta (UEFI Secure Boot + EAC v2 ready).</strong>
+  <strong>100% Xfce-free Pure-Rust desktop OS (<code>nfua-wm</code> + <code>nfua-sessiond</code> + <code>nfua-helperd</code> + 86 built-in apps) on uncomposited X11 — 1-click Steam &amp; Fortnite Linux Beta (UEFI Secure Boot + 4 EAC v2 flags), OS-wide animated AppStarting cursor, and Windows-parity UX out of the box.</strong>
 </p>
 
 <p align="center">
-  <a href="https://nfuaos.org/#download"><strong>Download Beta 2.0 ISOs</strong></a> &nbsp;&middot;&nbsp;
-  <a href="https://nfuaos.org/patches#beta-2.0"><strong>Patch Notes</strong></a> &nbsp;&middot;&nbsp;
+  <a href="https://nfuaos.org/#download"><strong>Download Beta 3.0 ISOs</strong></a> &nbsp;&middot;&nbsp;
+  <a href="https://nfuaos.org/patches#beta-3.0"><strong>Patch Notes</strong></a> &nbsp;&middot;&nbsp;
   <a href="https://nfuaos.org/inside"><strong>All 86 Apps</strong></a> &nbsp;&middot;&nbsp;
   <a href="https://nfuaos.org/leaderboard"><strong>NFUA-IDX v3.0 Leaderboard</strong></a> &nbsp;&middot;&nbsp;
   <a href="https://nfuaos.org/discord"><strong>Join Discord</strong></a> &nbsp;&middot;&nbsp;
@@ -56,14 +56,14 @@
 
 | Resource | Description |
 | --- | --- |
-| [**`nfuaos/nfua-shell-rs`**](https://github.com/nfuaos/nfua-shell-rs) | **Pure-Rust desktop shell &amp; 85 applets** compiled into one stripped ~43 MB multi-call binary (`tiny-skia` + MIT-SHM + `x11rb`, zero Qt/GTK) — Taskbar, Start Menu, Desktop + Live Wallpapers, Explorer, Task Manager, Settings, App Installer, PDF Viewer, Voice Recorder, Game Mode, `Alt+Z` Overlay, NFUA-IDX Benchmark &amp; more. |
-| [**`nfuaos/nfua-os`**](https://github.com/nfuaos/nfua-os) | Complete NFUA OS distribution repository — reproducible dual-ISO builder (`nfua-iso`), privileged polkit helpers, `linux-gamecapture`, documentation, issue tracker, and full compatibility matrix. |
-| [**`v26.04-beta2.0` Release**](https://github.com/nfuaos/nfua-os/releases/tag/v26.04-beta2.0) | GPG-signed **Beta 2.0** Dual ISOs (**NVIDIA 595-open** `2.20 GB` &amp; **Standard** `1.87 GB`), `SHA256SUMS`, `.asc` signatures, and full release notes. |
+| [**`nfuaos/nfua-shell-rs`**](https://github.com/nfuaos/nfua-shell-rs) | **100% Xfce-free Pure-Rust desktop stack** — native X11 window manager (`nfua-wm`), session supervisor (`nfua-sessiond`), 11/11 root Polkit daemon (`nfua-helperd`), and unified ~44 MB multi-call desktop shell (`tiny-skia` + MIT-SHM + `x11rb`, zero Qt/GTK/Xfce). |
+| [**`nfuaos/nfua-os`**](https://github.com/nfuaos/nfua-os) | Complete NFUA OS distribution repository — reproducible dual-ISO builder (`nfua-iso`), `linux-gamecapture`, documentation, issue tracker, and full compatibility matrix. |
+| [**`v26.04-beta3.0` Release**](https://github.com/nfuaos/nfua-os/releases/tag/v26.04-beta3.0) | GPG-signed **Beta 3.0** Dual ISOs (**NVIDIA 595-open** `2.20 GB` &amp; **Standard** `1.87 GB`), `SHA256SUMS`, `.asc` signatures, and full release notes. |
 | [**`nfuaos.org/leaderboard`**](https://nfuaos.org/leaderboard) | Live Season 2026 **NFUA-IDX v3.0** Community Rig Benchmarks (7 tiers from Potato PC to Supercomputer). |
 
 ---
 
 ### Verification &amp; Contact
-- **CDN Downloads:** `https://dl.nfuaos.org/beta2.0/`
+- **CDN Downloads:** `https://dl.nfuaos.org/beta3.0/`
 - **Offline Primary GPG Fingerprint:** `DEF0 17D6 768B 0C7F 5D27 7037 815B 6BD8 8CD3 15D2`
 - **Contact:** `hinoobfromua@gmail.com`
