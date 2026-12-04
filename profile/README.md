@@ -4,7 +4,7 @@
   </a>
 </p>
 
-<h1 align="center">NFUA OS 26.04 Beta 3.3</h1>
+<h1 align="center">NFUA OS 26.04 Beta 3.4</h1>
 
 <p align="center">
   <strong>Zero-bloat, zero-telemetry Pure-Rust X11 gaming Linux OS.</strong><br>
@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <a href="https://nfuaos.org/patches#beta-3.3"><img src="https://img.shields.io/badge/release-26.04%20Beta%203.3-0ea5e9?style=flat-square" alt="Release Beta 3.3"></a>
+  <a href="https://nfuaos.org/patches#beta-3.4"><img src="https://img.shields.io/badge/release-26.04%20Beta%203.4-0ea5e9?style=flat-square" alt="Release Beta 3.4"></a>
   <a href="https://github.com/nfuaos/nfua-shell-rs"><img src="https://img.shields.io/badge/desktop-Pure%20Rust%20X11%20(Zero%20Xfce)-f97316?style=flat-square" alt="Pure Rust X11"></a>
   <a href="https://nfuaos.org/patches#beta-2.0"><img src="https://img.shields.io/badge/idle%20RAM-0.69%20GB-22c55e?style=flat-square" alt="0.69 GB Idle RAM"></a>
   <a href="https://nfuaos.org/inside"><img src="https://img.shields.io/badge/built--in%20apps-86%20native-6366f1?style=flat-square" alt="86 Native Apps"></a>
@@ -21,7 +21,7 @@
 
 <p align="center">
   <a href="https://nfuaos.org/#download"><strong>Download ISOs</strong></a> &nbsp;&middot;&nbsp;
-  <a href="https://nfuaos.org/patches#beta-3.3"><strong>Beta 3.3 Patch Notes</strong></a> &nbsp;&middot;&nbsp;
+  <a href="https://nfuaos.org/patches#beta-3.4"><strong>Beta 3.4 Patch Notes</strong></a> &nbsp;&middot;&nbsp;
   <a href="https://nfuaos.org/inside"><strong>All 86 Apps</strong></a> &nbsp;&middot;&nbsp;
   <a href="https://nfuaos.org/leaderboard"><strong>NFUA-IDX Leaderboard</strong></a> &nbsp;&middot;&nbsp;
   <a href="https://nfuaos.org/discord"><strong>Discord</strong></a> &nbsp;&middot;&nbsp;
@@ -60,7 +60,7 @@
 ### Real-Hardware Proof
 
 <p align="center">
-  <a href="https://nfuaos.org/patches#beta-3.3">
+  <a href="https://nfuaos.org/patches#beta-3.4">
     <img src="https://nfuaos.org/assets/beta20-ram-before-after.webp?v=201" alt="Same 4 GB laptop running 16 open apps: Python/Qt 1.6 GB vs Pure Rust 0.8 GB" width="760">
   </a>
   <br>
