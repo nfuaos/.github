@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://nfuaos.org">
-    <img src="https://nfuaos.org/assets/og-home.png?v=35" alt="NFUA OS — Pure-Rust Gaming Linux Desktop" width="760">
+    <img src="https://raw.githubusercontent.com/nfuaos/nfua-os/main/docs/assets/hero-banner.png?v=36" alt="NFUA OS — Pure-Rust Gaming Linux Desktop" width="760">
   </a>
 </p>
 
