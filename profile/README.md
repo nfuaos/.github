@@ -4,26 +4,27 @@
   </a>
 </p>
 
-<h1 align="center">NFUA OS 26.04 Beta 4.0</h1>
+<h1 align="center">NFUA OS 26.04 Beta 5.0</h1>
 
 <p align="center">
-  <strong>Pure-Rust OS Installer, Zero-Python ISOs &amp; Live Art Engine.</strong><br>
-  Native <code>nfua-setup</code> installer (<code>1.37&nbsp;MB</code>, <code>50&nbsp;ms</code> start, ~30s Btrfs/Ext4 install), custom window manager &amp; 86 native desktop apps &mdash; built for real hardware fullscreen, sub-2&nbsp;GiB dual ISOs, and familiar desktop usability.
+  <strong>Security-Hardened Pure-Rust Desktop, All-67-Apps i18n (111 Languages), Real-Hardware Laptop Polish &amp; Community Themes.</strong><br>
+  Backed by <strong>61 security &amp; hardware audits</strong> across all 83 Pure-Rust crates (0 Critical/High remaining), <strong>firewall ON by default</strong> on fresh ISOs, LUKS2 separate <code>/boot</code> + Argon2id, and sub-2&nbsp;GiB dual ISOs.
 </p>
 
 <p align="center">
-  <a href="https://nfuaos.org/patches#beta-4.0"><img src="https://img.shields.io/badge/release-26.04%20Beta%204.0-0ea5e9?style=flat-square" alt="Release Beta 4.0"></a>
-  <a href="https://github.com/nfuaos/nfua-shell-rs"><img src="https://img.shields.io/badge/desktop-Pure%20Rust%20X11%20(Zero%20Python)-f97316?style=flat-square" alt="Pure Rust X11 (Zero Python)"></a>
-  <a href="https://github.com/nfuaos/nfua-os/releases/tag/v26.04-beta4.0"><img src="https://img.shields.io/badge/ISOs-Sub--2.00%20GiB%20(GitHub%20%2B%20R2)-38bdf8?style=flat-square" alt="Sub-2.00 GiB ISOs"></a>
-  <a href="https://nfuaos.org/patches#beta-2.0"><img src="https://img.shields.io/badge/idle%20RAM-0.69%20GB-22c55e?style=flat-square" alt="0.69 GB Idle RAM"></a>
-  <a href="https://nfuaos.org/inside"><img src="https://img.shields.io/badge/built--in%20apps-86%20native-6366f1?style=flat-square" alt="86 Native Apps"></a>
+  <a href="https://nfuaos.org/patches#beta-5.0"><img src="https://img.shields.io/badge/release-26.04%20Beta%205.0-0ea5e9?style=flat-square" alt="Release Beta 5.0"></a>
+  <a href="https://github.com/nfuaos/nfua-os"><img src="https://img.shields.io/badge/desktop-Pure%20Rust%20X11%20(83%20crates)-f97316?style=flat-square" alt="Pure Rust X11 (83 crates)"></a>
+  <a href="https://github.com/nfuaos/nfua-os/releases/tag/v26.04-beta5.0"><img src="https://img.shields.io/badge/ISOs-Sub--2.00%20GiB%20(GitHub%20%2B%20R2)-38bdf8?style=flat-square" alt="Sub-2.00 GiB ISOs"></a>
+  <a href="https://nfuaos.org/patches#beta-5.0"><img src="https://img.shields.io/badge/languages-111%20(All%2067%20Apps)-22c55e?style=flat-square" alt="111 Languages"></a>
+  <a href="https://nfuaos.org/themes"><img src="https://img.shields.io/badge/themes-Community%20Hub-6366f1?style=flat-square" alt="Community Themes Hub"></a>
   <a href="https://nfuaos.org/discord"><img src="https://img.shields.io/badge/community-Discord-5865F2?style=flat-square" alt="Discord"></a>
 </p>
 
 <p align="center">
   <a href="https://nfuaos.org/#download"><strong>Download ISOs</strong></a> &nbsp;&middot;&nbsp;
-  <a href="https://nfuaos.org/patches#beta-4.0"><strong>Beta 4.0 Patch Notes</strong></a> &nbsp;&middot;&nbsp;
-  <a href="https://github.com/nfuaos/nfua-os/releases/tag/v26.04-beta4.0"><strong>GitHub Release</strong></a> &nbsp;&middot;&nbsp;
+  <a href="https://nfuaos.org/patches#beta-5.0"><strong>Beta 5.0 Patch Notes</strong></a> &nbsp;&middot;&nbsp;
+  <a href="https://github.com/nfuaos/nfua-os/releases/tag/v26.04-beta5.0"><strong>GitHub Release</strong></a> &nbsp;&middot;&nbsp;
+  <a href="https://nfuaos.org/themes"><strong>Community Themes</strong></a> &nbsp;&middot;&nbsp;
   <a href="https://nfuaos.org/inside"><strong>All 86 Apps</strong></a> &nbsp;&middot;&nbsp;
   <a href="https://nfuaos.org/leaderboard"><strong>NFUA-IDX Leaderboard</strong></a> &nbsp;&middot;&nbsp;
   <a href="https://nfuaos.org/discord"><strong>Discord</strong></a> &nbsp;&middot;&nbsp;
@@ -37,12 +38,12 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4>Pure-Rust OS Installer &amp; Sub-2 GiB ISOs</h4>
-      New <strong><code>nfua-setup</code></strong> (<code>1.37&nbsp;MB</code>, <code>50&nbsp;ms</code> launch, ~30s real-hardware Btrfs/Ext4 install across UEFI, Secure Boot &amp; Legacy BIOS) eliminates Calamares, Qt6/KF6, and every NFUA Python file from the ISO &mdash; shrinking both Standard and NVIDIA ISOs under <strong>2.00&nbsp;GiB</strong> for direct GitHub Releases + R2 downloads.
+      <h4>61-Audit Security Hardening &amp; Firewall-On-By-Default</h4>
+      Crate-by-crate security audit across all <strong>83 Pure-Rust crates</strong> (0 Critical/High remaining). Fresh Beta 5.0 ISOs boot with <strong><code>ufw</code> ON</strong> (default-deny incoming), hardened SSH (key-only on WAN, LAN password fallback), LLMNR off, LUKS2 separate <code>/boot</code> + Argon2id + atomic Btrfs rollback, Desktop untrusted <code>.desktop</code> gating, Polkit grab/arming, and <strong>0 personal path leaks</strong>.
     </td>
     <td width="50%" valign="top">
-      <h4>Live Art Engine &amp; Personalization Studio</h4>
-      4K procedural live wallpapers &mdash; <strong>Northern Lights</strong> (<code>3.3&nbsp;ms</code>), <strong><code>Midnight Rain</code></strong> (<code>0.69&nbsp;ms</code>), <strong><code>Sakura Night</code></strong> (<code>0.35&nbsp;ms</code>), <strong><code>Twilight Comets</code></strong> (<code>2.7&nbsp;ms</code>), and <strong>Morphing Polyhedra</strong> (<code>1.4&nbsp;ms</code>) &mdash; with 8 Color Themes + 360&deg; Hue Shift, Monitor-Hz Auto FPS (Custom <code>5&ndash;500&nbsp;FPS</code>), <code>0.00%</code> CPU in games, and a zero-scroll 4-tab <strong>Personalization Studio</strong> (<code>960&times;680</code>).
+      <h4>100% All-67-Apps Localization &amp; Real-Hardware Laptop Polish</h4>
+      Every Pure-Rust GUI app &amp; shared dialog wired into <strong>111 global languages</strong> (<code>13,577</code> catalog entries, <code>6,210/6,210</code> keys, native Ukrainian QA, zero Russian leaks). Dual-laptop hardware verified: <code>nfua-power --daemon</code> idle/lid/AC-battery, 5-backend battery charge limits, RTD3 0% dGPU wakeups, <code>earlyoom</code>, fractional <code>1.5&times;</code>/<code>1.75&times;</code> HiDPI &amp; <code>1366&times;768</code> fit.
     </td>
   </tr>
   <tr>
