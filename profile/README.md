@@ -43,7 +43,7 @@
     </td>
     <td width="50%" valign="top">
       <h4>100% All-67-Apps Localization &amp; Real-Hardware Laptop Polish</h4>
-      Every Pure-Rust GUI app &amp; shared dialog wired into <strong>111 global languages</strong> (<code>13,577</code> catalog entries, <code>6,210/6,210</code> keys, native Ukrainian QA, zero Russian leaks). Dual-laptop hardware verified: <code>nfua-power --daemon</code> idle/lid/AC-battery, 5-backend battery charge limits, RTD3 0% dGPU wakeups, <code>earlyoom</code>, fractional <code>1.5&times;</code>/<code>1.75&times;</code> HiDPI &amp; <code>1366&times;768</code> fit.
+      Every Pure-Rust GUI app &amp; shared dialog wired into <strong>111 global languages</strong> (<code>13,577</code> catalog entries, <code>6,210/6,210</code> keys, native Ukrainian QA). Dual-laptop hardware verified: <code>nfua-power --daemon</code> idle/lid/AC-battery, 5-backend battery charge limits, RTD3 0% dGPU wakeups, <code>earlyoom</code>, fractional <code>1.5&times;</code>/<code>1.75&times;</code> HiDPI &amp; <code>1366&times;768</code> fit.
     </td>
   </tr>
   <tr>
