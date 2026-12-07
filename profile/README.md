@@ -4,26 +4,26 @@
   </a>
 </p>
 
-<h1 align="center">NFUA OS 26.04 Beta 5.0</h1>
+<h1 align="center">NFUA OS 26.04 Beta 7.0</h1>
 
 <p align="center">
   <strong>Security-Hardened Pure-Rust Desktop, All-67-Apps i18n (111 Languages), Real-Hardware Laptop Polish &amp; Community Themes.</strong><br>
-  Backed by <strong>61 security &amp; hardware audits</strong> across all 83 Pure-Rust crates (0 Critical/High remaining), <strong>firewall ON by default</strong> on fresh ISOs, LUKS2 separate <code>/boot</code> + Argon2id, and sub-2&nbsp;GiB dual ISOs.
+  Backed by <strong>61 security &amp; hardware audits</strong> across all 84 Rust crates (0 Critical/High remaining), <strong>firewall ON by default</strong> on fresh ISOs, LUKS2 separate <code>/boot</code> + Argon2id, and sub-2&nbsp;GiB dual ISOs.
 </p>
 
 <p align="center">
-  <a href="https://nfuaos.org/patches#beta-5.0"><img src="https://img.shields.io/badge/release-26.04%20Beta%205.0-0ea5e9?style=flat-square" alt="Release Beta 5.0"></a>
+  <a href="https://nfuaos.org/patches#beta-7.0"><img src="https://img.shields.io/badge/release-26.04%20Beta%207.0-0ea5e9?style=flat-square" alt="Release Beta 7.0"></a>
   <a href="https://github.com/nfuaos/nfua-os"><img src="https://img.shields.io/badge/desktop-Pure%20Rust%20X11%20(83%20crates)-f97316?style=flat-square" alt="Pure Rust X11 (83 crates)"></a>
-  <a href="https://github.com/nfuaos/nfua-os/releases/tag/v26.04-beta5.0"><img src="https://img.shields.io/badge/ISOs-Sub--2.00%20GiB%20(GitHub%20%2B%20R2)-38bdf8?style=flat-square" alt="Sub-2.00 GiB ISOs"></a>
-  <a href="https://nfuaos.org/patches#beta-5.0"><img src="https://img.shields.io/badge/languages-111%20(All%2067%20Apps)-22c55e?style=flat-square" alt="111 Languages"></a>
+  <a href="https://github.com/nfuaos/nfua-os/releases/tag/v26.04-beta7.0"><img src="https://img.shields.io/badge/ISOs-Sub--2.00%20GiB%20(GitHub%20%2B%20R2)-38bdf8?style=flat-square" alt="Sub-2.00 GiB ISOs"></a>
+  <a href="https://nfuaos.org/patches#beta-7.0"><img src="https://img.shields.io/badge/languages-111%20(All%2067%20Apps)-22c55e?style=flat-square" alt="111 Languages"></a>
   <a href="https://nfuaos.org/themes"><img src="https://img.shields.io/badge/themes-Community%20Hub-6366f1?style=flat-square" alt="Community Themes Hub"></a>
   <a href="https://nfuaos.org/discord"><img src="https://img.shields.io/badge/community-Discord-5865F2?style=flat-square" alt="Discord"></a>
 </p>
 
 <p align="center">
   <a href="https://nfuaos.org/#download"><strong>Download ISOs</strong></a> &nbsp;&middot;&nbsp;
-  <a href="https://nfuaos.org/patches#beta-5.0"><strong>Beta 5.0 Patch Notes</strong></a> &nbsp;&middot;&nbsp;
-  <a href="https://github.com/nfuaos/nfua-os/releases/tag/v26.04-beta5.0"><strong>GitHub Release</strong></a> &nbsp;&middot;&nbsp;
+  <a href="https://nfuaos.org/patches#beta-7.0"><strong>Beta 7.0 Patch Notes</strong></a> &nbsp;&middot;&nbsp;
+  <a href="https://github.com/nfuaos/nfua-os/releases/tag/v26.04-beta7.0"><strong>GitHub Release</strong></a> &nbsp;&middot;&nbsp;
   <a href="https://nfuaos.org/themes"><strong>Community Themes</strong></a> &nbsp;&middot;&nbsp;
   <a href="https://nfuaos.org/inside"><strong>All 86 Apps</strong></a> &nbsp;&middot;&nbsp;
   <a href="https://nfuaos.org/leaderboard"><strong>NFUA-IDX Leaderboard</strong></a> &nbsp;&middot;&nbsp;
@@ -39,7 +39,7 @@
   <tr>
     <td width="50%" valign="top">
       <h4>61-Audit Security Hardening &amp; Firewall-On-By-Default</h4>
-      Crate-by-crate security audit across all <strong>83 Pure-Rust crates</strong> (0 Critical/High remaining). Fresh Beta 5.0 ISOs boot with <strong><code>ufw</code> ON</strong> (default-deny incoming), hardened SSH (key-only on WAN, LAN password fallback), LLMNR off, LUKS2 separate <code>/boot</code> + Argon2id + atomic Btrfs rollback, Desktop untrusted <code>.desktop</code> gating, Polkit grab/arming, and <strong>0 personal path leaks</strong>.
+      Crate-by-crate security audit across all <strong>84 Rust crates</strong> (0 Critical/High remaining). Fresh Beta 7.0 ISOs boot with <strong><code>ufw</code> ON</strong> (default-deny incoming), hardened SSH (key-only on WAN, LAN password fallback), LLMNR off, LUKS2 separate <code>/boot</code> + Argon2id + atomic Btrfs rollback, Desktop untrusted <code>.desktop</code> gating, Polkit grab/arming, and <strong>0 personal path leaks</strong>.
     </td>
     <td width="50%" valign="top">
       <h4>100% All-67-Apps Localization &amp; Real-Hardware Laptop Polish</h4>
