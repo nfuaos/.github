@@ -8,7 +8,7 @@
 
 <p align="center">
   <strong>A fast, familiar X11 gaming desktop built from scratch in Rust.</strong><br>
-  Low input latency, real uncomposited fullscreen, <code>0.69 GB</code> idle RAM, <strong>87 built-in apps</strong> (including native <strong>NFUA Remote</strong> LAN &amp; Phone QR streaming), firewall ON by default, 111 languages, and 1-click signed OTA updates.
+  Low input latency, real uncomposited fullscreen, <code>0.4 GB</code> in-use idle RAM (<code>~0.6 GB</code> <code>free -m</code>), <strong>87 built-in apps</strong> (including native <strong>NFUA Remote</strong> LAN &amp; Phone QR streaming), firewall ON by default, 111 languages, and 1-click signed OTA updates.
 </p>
 
 <p align="center">
@@ -67,7 +67,7 @@
     <img src="https://nfuaos.org/assets/beta20-ram-before-after.webp?v=201" alt="Same 4 GB laptop running 16 open apps: Beta 1.3 Python 1.6 GB vs Beta 2.0 native Rust 0.8 GB" width="760">
   </a>
   <br>
-  <sub><strong>Same 2012 4 GB RAM laptop, exact same 16 apps open simultaneously:</strong> <code>1.6 GB (44%)</code> in Python/Qt &rarr; <strong><code>0.8 GB (22%)</code></strong> native with <code>0 B</code> swap (<code>0.69 GB</code> idle, <code>79.5 MB</code> True PSS across all 23 shell daemons, up to <strong>10&times; faster</strong> app launches).</sub>
+  <sub><strong>Same 2012 4 GB RAM laptop, exact same 16 apps open simultaneously:</strong> <code>1.6 GB (44%)</code> in Python/Qt &rarr; <strong><code>0.8 GB (22%)</code></strong> native with <code>0 B</code> swap (<code>0.4 GB</code> in-use idle / <code>~0.6 GB</code> <code>free -m</code>, <code>79.5 MB</code> True PSS across all 23 shell daemons, up to <strong>10&times; faster</strong> app launches).</sub>
 </p>
 
 <table>
