@@ -4,7 +4,7 @@
   </a>
 </p>
 
-<h1 align="center">NFUA OS 26.04 Beta 7.1</h1>
+<h1 align="center">NFUA OS 26.04 Beta 8.0</h1>
 
 <p align="center">
   <strong>A fast, familiar X11 gaming desktop built from scratch in Rust.</strong><br>
@@ -12,18 +12,18 @@
 </p>
 
 <p align="center">
-  <a href="https://nfuaos.org/patches#beta-7.1"><img src="https://img.shields.io/badge/release-26.04%20Beta%207.1-0ea5e9?style=flat-square" alt="Release Beta 7.1"></a>
+  <a href="https://nfuaos.org/patches#beta-8.0"><img src="https://img.shields.io/badge/release-26.04%20Beta%208.0-0ea5e9?style=flat-square" alt="Release Beta 8.0"></a>
   <a href="https://github.com/nfuaos/nfua-shell-rs"><img src="https://img.shields.io/badge/desktop-Rust%20X11%20(84%20crates)-f97316?style=flat-square" alt="Rust X11 (84 crates)"></a>
-  <a href="https://github.com/nfuaos/nfua-os/releases/tag/v26.04-beta7.1"><img src="https://img.shields.io/badge/OTA-1--Click%20Signed%20APT-38bdf8?style=flat-square" alt="1-Click Signed OTA"></a>
-  <a href="https://nfuaos.org/patches#beta-7.1"><img src="https://img.shields.io/badge/languages-111%20(35%20Full%20Offline)-22c55e?style=flat-square" alt="111 Languages"></a>
+  <a href="https://github.com/nfuaos/nfua-os/releases/tag/v26.04-beta8.0"><img src="https://img.shields.io/badge/OTA-1--Click%20Signed%20APT-38bdf8?style=flat-square" alt="1-Click Signed OTA"></a>
+  <a href="https://nfuaos.org/patches#beta-8.0"><img src="https://img.shields.io/badge/languages-111%20(35%20Full%20Offline)-22c55e?style=flat-square" alt="111 Languages"></a>
   <a href="https://nfuaos.org/themes"><img src="https://img.shields.io/badge/themes-Community%20Hub-6366f1?style=flat-square" alt="Community Themes Hub"></a>
   <a href="https://nfuaos.org/discord"><img src="https://img.shields.io/badge/community-Discord-5865F2?style=flat-square" alt="Discord"></a>
 </p>
 
 <p align="center">
   <a href="https://nfuaos.org/#download"><strong>Download ISOs</strong></a> &nbsp;&middot;&nbsp;
-  <a href="https://nfuaos.org/patches#beta-7.1"><strong>Beta 7.1 Patch Notes</strong></a> &nbsp;&middot;&nbsp;
-  <a href="https://github.com/nfuaos/nfua-os/releases/tag/v26.04-beta7.1"><strong>GitHub Release</strong></a> &nbsp;&middot;&nbsp;
+  <a href="https://nfuaos.org/patches#beta-8.0"><strong>Beta 8.0 Patch Notes</strong></a> &nbsp;&middot;&nbsp;
+  <a href="https://github.com/nfuaos/nfua-os/releases/tag/v26.04-beta8.0"><strong>GitHub Release</strong></a> &nbsp;&middot;&nbsp;
   <a href="https://nfuaos.org/themes"><strong>Community Themes</strong></a> &nbsp;&middot;&nbsp;
   <a href="https://nfuaos.org/inside"><strong>All 87 Apps</strong></a> &nbsp;&middot;&nbsp;
   <a href="https://nfuaos.org/leaderboard"><strong>NFUA-IDX Leaderboard</strong></a> &nbsp;&middot;&nbsp;
@@ -73,11 +73,11 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://nfuaos.org/patches#beta-7.1">
-        <img src="https://raw.githubusercontent.com/nfuaos/nfua-os/main/docs/assets/beta71-nfua-remote.webp" alt="NFUA Remote built-in LAN desktop and game streaming app" width="100%">
+      <a href="https://nfuaos.org/patches#beta-8.0">
+        <img src="https://raw.githubusercontent.com/nfuaos/nfua-os/main/docs/assets/beta80-hud-settings.webp" alt="NFUA HUD v3 Settings studio with live 1:1 Esports overlay preview" width="100%">
       </a>
       <br>
-      <sub><strong>NFUA Remote (Beta 7.1)</strong> &mdash; Built-in native X11 LAN desktop &amp; game streaming with NVENC/VAAPI, <code>4000 Hz</code> mouse coalescing, and 1-scan <strong>Phone QR WebRTC PWA</strong>.</sub>
+      <sub><strong>NFUA HUD v3 &amp; Custom 7.3.8 Esports Kernel (Beta 8.0)</strong> &mdash; Built-in Vulkan/OpenGL overlay with live 1:1 settings studio, universal Clang 21 ThinLTO kernel + automatic Secure Boot fallback, and hardened <code>nfua-sched</code>.</sub>
     </td>
     <td width="50%" valign="top">
       <a href="https://nfuaos.org/inside">
